@@ -1,0 +1,130 @@
+# =============================================================================
+# MPEPO KITCHEN POS - GITIGNORE
+# Keep only essential files that employers want to see
+# =============================================================================
+
+# Python Cache & Compiled Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+.env/
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Database Files (Keep schema, remove actual data)
+*.db
+*.sqlite
+*.sqlite3
+mpepo_pos.db
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+
+# Environment Variables (Keep .env.example, remove .env)
+.env
+.env.local
+.env.production
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Flutter Specific
+flutter_files/.dart_tool/
+flutter_files/.flutter-plugins
+flutter_files/.flutter-plugins-dependencies
+flutter_files/.packages
+flutter_files/.pub-cache/
+flutter_files/.pub/
+flutter_files/build/
+flutter_files/ios/Flutter/Generated.xcconfig
+flutter_files/ios/Runner/GeneratedPluginRegistrant.*
+flutter_files/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+flutter_files/android/.gradle/
+flutter_files/android/captures/
+flutter_files/android/gradlew
+flutter_files/android/gradlew.bat
+flutter_files/android/local.properties
+flutter_files/android/**/GeneratedPluginRegistrant.java
+
+# Test Files (Keep test structure, remove coverage)
+.coverage
+htmlcov/
+.tox/
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Documentation Build Files
+docs/_build/
+site/
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Personal/Development Files
+add_product.py
+update_prices.py
+test_*.py
+debug_*.py
+
+# Submission Files (Remove assignment-specific files)
+*submission*
+*Submission*
+*SUBMISSION*
+Appendix_*.txt
+*presentation*
+*Presentation*
+*.zip
+*.rar
+
+# Keep These Important Files:
+# ✅ Source code (.py, .dart files)
+# ✅ Configuration (pubspec.yaml, requirements.txt)
+# ✅ Documentation (README.md)
+# ✅ Database schema (models/)
+# ✅ API routes and schemas
+# ✅ Main application files
