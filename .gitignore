@@ -1,6 +1,6 @@
 # =============================================================================
 # MPEPO KITCHEN POS - GITIGNORE
-# Keep only essential files that employers want to see
+
 # =============================================================================
 
 # Python Cache & Compiled Files
@@ -69,7 +69,7 @@ mpepo_pos.db
 ehthumbs.db
 Thumbs.db
 
-# Flutter Specific
+# Flutter Specific (Keep source code, exclude build files)
 flutter_files/.dart_tool/
 flutter_files/.flutter-plugins
 flutter_files/.flutter-plugins-dependencies
@@ -77,15 +77,12 @@ flutter_files/.packages
 flutter_files/.pub-cache/
 flutter_files/.pub/
 flutter_files/build/
-flutter_files/ios/Flutter/Generated.xcconfig
-flutter_files/ios/Runner/GeneratedPluginRegistrant.*
-flutter_files/android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
-flutter_files/android/.gradle/
-flutter_files/android/captures/
-flutter_files/android/gradlew
-flutter_files/android/gradlew.bat
-flutter_files/android/local.properties
-flutter_files/android/**/GeneratedPluginRegistrant.java
+flutter_files/ios/
+flutter_files/android/
+
+# Keep Flutter source code:
+# ✅ flutter_files/lib/ (source code)
+# ✅ flutter_files/pubspec.yaml (dependencies)
 
 # Test Files (Keep test structure, remove coverage)
 .coverage
