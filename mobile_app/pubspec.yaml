@@ -24,6 +24,10 @@ dev_dependencies:
 flutter:
   uses-material-design: true
   assets:
+    - assets/coke.jpg
+    - assets/fish.jpg
+    - assets/steww.jpg
     - assets/ugali.jpg
-    - assets/stew.jpg
-    - assets/24670.jpg
+
+
+
