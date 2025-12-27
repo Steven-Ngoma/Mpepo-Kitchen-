@@ -162,7 +162,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [ ] Advanced analytics dashboard
 - [ ] Cloud synchronization
 
-## 📞 Contact
+## 📞 Contacts
+Email:stevenngoma697@gmail.com
+Phone Number: 0776987839
 
 For questions or support, please open an issue in this repository.
 
